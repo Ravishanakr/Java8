@@ -1,0 +1,21 @@
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+package com.part1;
+
+public class Prac {
+	public static void main(String[] args) {
+		String s = "abcdab";
+
+		String longestSubString = "";
+		String longestOverall = "";
+		
+		
+		
+		for (int i = 0; i < s.length(); i++) {
+			
+		}
+		
+		
+
+	}
+}

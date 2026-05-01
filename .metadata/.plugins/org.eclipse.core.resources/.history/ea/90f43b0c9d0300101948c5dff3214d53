@@ -1,0 +1,17 @@
+package com.part2;
+
+public class Prac {
+
+	public static void main(String[] args) {
+
+		String s = "Ravi Shnakar";
+
+		for (int i = 0; i < s.length(); i++) {
+
+			
+			
+		}
+
+	}
+
+}

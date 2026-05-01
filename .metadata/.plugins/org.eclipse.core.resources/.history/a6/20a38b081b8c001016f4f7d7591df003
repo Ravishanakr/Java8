@@ -1,0 +1,36 @@
+package com.part1;
+
+import java.util.HashSet;
+
+//Java Program To Find Longest Substring 
+
+//Without Repeated Character
+
+public class Programe10 {
+
+	public static void main(String[] args) {
+
+		String s = "abcdab";
+
+		HashSet<Character> c = new HashSet<>();
+
+		String longestOverall = "";
+		String longestTillnow = "";
+		
+		
+		
+		for (int i = 0; i < s.length(); i++) {
+			
+		}
+		
+		
+		
+		
+		
+		
+		
+		
+
+	}
+
+}

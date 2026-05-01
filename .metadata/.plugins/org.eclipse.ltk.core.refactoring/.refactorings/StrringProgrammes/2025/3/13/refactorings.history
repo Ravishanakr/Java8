@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Programm5.java&apos; to &apos;StrringProgrammes/src/com.part2&apos;&#x0D;&#x0A;- Original project: &apos;StrringProgrammes&apos;&#x0D;&#x0A;- Destination element: &apos;StrringProgrammes/src/com.part2&apos;&#x0D;&#x0A;- Original element: &apos;com.part2.Programm5.java&apos;" description="Copy compilation unit" destination="/src&lt;com.part2" element1="/src&lt;com.part2{Programm5.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1742751054088" units="1" version="1.0"/>
+</session>

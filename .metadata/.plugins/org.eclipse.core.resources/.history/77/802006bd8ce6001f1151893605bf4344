@@ -1,0 +1,13 @@
+public class A {
+
+	public static void main(String[] args) {
+
+		String name = "Ravi";
+		char[] charArray = name.toCharArray();
+
+		
+		System.out.println(charArray.length);
+		
+
+	}
+}

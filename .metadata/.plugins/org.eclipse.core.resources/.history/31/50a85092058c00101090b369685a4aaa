@@ -1,0 +1,24 @@
+package com.part2;
+
+public class Prac {
+
+	public static void main(String[] args) {
+		String x = "AAB";
+
+		char[] charArray = x.toCharArray();
+
+		for (int i = 0; i < charArray.length; i++) {
+
+			for (int j = i; j < charArray.length; j++) {
+				
+				
+				if (i!=j && charArray.charAt(i) == charArray.charAt(j))
+				{
+					
+				}
+			}
+		}
+
+	}
+
+}

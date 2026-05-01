@@ -1,0 +1,14 @@
+package com.part1;
+//Java Program To Find Longest Substring 
+
+//Without Repeated Character
+
+public class Programe10 {
+
+	public static void main(String[] args) {
+
+		String s = "abcdab";
+
+	}
+
+}
